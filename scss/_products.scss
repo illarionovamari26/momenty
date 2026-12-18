@@ -1,0 +1,147 @@
+.specials {
+  padding-top: 64px;
+
+  
+  &_cart {
+    padding-bottom: 64px;
+  }
+
+  &__title {
+    margin-bottom: 32px;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 59px;
+    color: $color-black;
+  }
+}
+
+.catalog {
+  padding-top: 64px;
+  padding-bottom: 64px;
+
+  &__title {
+    margin-bottom: 32px;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 59px;
+    color: $color-black;
+  }
+
+  &__link {
+    display: inline-block;
+    margin-top: 32px;
+    font-size: 16px;
+    line-height: 24px;
+    color: $color-black;
+
+    &:hover {
+      color: $color-grey;
+    }
+  }
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 56px;
+}
+
+.product {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  
+
+  &__img {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  &__title {
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 29px;
+    color: $color-black;
+  }
+
+  &__desc {
+    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 17px;
+    color: $color-grey;
+  }
+
+  &__prices {
+    display: flex;
+    gap: 32px;
+  }
+
+  &__price {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 29px;
+    color: $color-text;
+
+    // старая (зачёркнутая) цена
+    &_old {
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 29px;
+      text-decoration-line: line-through;
+      color: $color-grey;
+    }
+  }
+
+  &__buttons {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: none;
+    gap: 12px;
+  }
+
+  &__button {
+    width: 24px;
+    height: 24px;
+    background-color: transparent;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border: none;
+    cursor: pointer;
+
+    &_cart {
+      background-image: url("./img/cart.svg");
+    }
+
+    &_like {
+      background-image: url("./img/heart.svg");
+    }
+  }
+
+
+  &:hover .product__buttons {
+    display: flex;
+  }
+
+  
+  &_catalog {
+    width: 100%;
+  }
+}
+
+
+.product__button {
+  transition: opacity 1s;
+
+  &:hover {
+    opacity: 0.6;
+  }
+}
+
+.catalog__link {
+  transition: color 1s;
+}

@@ -1,0 +1,83 @@
+.catalog-page {
+  padding-top: 64px;
+  padding-bottom: 64px;
+
+  &__controls {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  &__filter,
+  &__select {
+    height: 40px;
+    padding-left: 24px;
+    padding-right: 48px;
+    background-color: $color-white;
+    background-image: url("./img/arrow.svg");
+    background-position: calc(100% - 20px);
+    background-size: 20px;
+    background-repeat: no-repeat;
+    border: 1px solid $color-grey-light;
+    border-radius: $radius;
+    font-size: 16px;
+    line-height: 20px;
+    color: $color-black;
+    appearance: none;
+    cursor: pointer;
+  }
+
+  &__filter {
+    font-weight: 500;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 32px;
+    row-gap: 56px;
+    margin-bottom: 32px;
+  }
+
+  &__more {
+    font-size: 14px;
+    line-height: 17px;
+    color: $color-black;
+
+    &:hover {
+      color: $color-grey;
+    }
+  }
+}
+
+.breadcrumbs {
+  display: flex;
+  gap: 12px;
+  font-size: 16px;
+  line-height: 20px;
+
+  &__link {
+    color: $color-black;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+
+.catalog-page__select {
+  transition: border-color 1s;
+
+  &:hover {
+    border-color: $color-black;
+  }
+}
+
+.catalog-page__more,
+.breadcrumbs__link {
+  transition: color 1s;
+}

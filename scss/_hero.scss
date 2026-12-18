@@ -1,0 +1,80 @@
+.top {
+  min-height: 735px;
+  background-image: url("./img/top-bg.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: $color-white;
+
+  &__title {
+    margin-top: 64px;
+    margin-bottom: 16px;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 70px;
+    max-width: 792px;
+  }
+
+  &__text {
+    margin-bottom: 16px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  &__link {
+    font-size: 16px;
+    line-height: 24px;
+    color: $color-white;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  // Главная: затемняем левую часть баннера, где стоит заголовок.
+  // Справа баннер остаётся светлым, поэтому книги видно как на макете.
+  &_main {
+    background-image: linear-gradient(90deg,
+        rgba(0, 0, 0, 0.75) 0%,
+        rgba(0, 0, 0, 0.35) 50%,
+        rgba(0, 0, 0, 0) 78%),
+      url("./img/top-bg.jpg");
+  }
+
+  &_catalog {
+    min-height: 400px;
+    background-image: url("./img/catalog-bg.jpg");
+  }
+
+  
+  &_cart {
+    min-height: 400px;
+    background-image: url("./img/cart-bg.jpg");
+  }
+
+  
+  &__title_catalog,
+  &__title_cart {
+    margin-top: 128px;
+  }
+}
+
+// На телефоне широкий баннер сильно обрезается, поэтому ставим вертикальный
+@media (max-width: 767px) {
+  .top_main {
+    background-image: linear-gradient(180deg,
+        rgba(0, 0, 0, 0.8) 0%,
+        rgba(0, 0, 0, 0.6) 40%,
+        rgba(0, 0, 0, 0.15) 70%,
+        rgba(0, 0, 0, 0) 90%),
+      url("./img/top-bg-mobile.jpg");
+  }
+}
+
+.top__link {
+  transition: opacity 1s;
+
+  &:hover {
+    opacity: 0.7;
+  }
+}

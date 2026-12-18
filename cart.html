@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина — Моменты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <section class="top top_cart center">
+    <header class="header">
+      <a class="header__logo-link" href="index.html"><img class="header__logo" src="./img/logo.svg" alt="Логотип"></a>
+      <nav class="header__nav">
+        <ul class="header__menu">
+          <li class="header__item"><a class="header__link" href="catalog.html">Каталог</a></li>
+          <li class="header__item"><a class="header__link" href="cart.html">Корзина</a></li>
+        </ul>
+      </nav>
+      <div class="header__mobile">
+        <button class="header__icon header__icon_search" type="button" aria-label="Поиск"></button>
+        <details class="header__menu-mob">
+          <summary class="header__icon header__icon_menu" aria-label="Меню"></summary>
+          <nav class="header__menu-mob-list"><a class="header__menu-mob-link" href="index.html">Главная</a><a
+              class="header__menu-mob-link" href="catalog.html">Каталог</a><a class="header__menu-mob-link"
+              href="cart.html">Корзина</a></nav>
+        </details><a class="header__icon header__icon_cart" href="cart.html" aria-label="Корзина"></a>
+      </div>
+    </header>
+
+    <h1 class="top__title top__title_cart">Корзина</h1>
+  </section>
+
+  <section class="upload center">
+    <h2 class="upload__title">Фото для альбома</h2>
+    <p class="upload__text">Выберите фотографии, из которых мы соберём ваш альбом. Можно добавить сразу несколько —
+      они появятся здесь, и вы увидите, что именно попадёт в книгу.</p>
+
+    <label class="upload__button">
+      Выбрать фото
+      <input class="upload__input" type="file" accept="image/*" multiple hidden>
+    </label>
+
+    <p class="upload__count">Выбрано: 0</p>
+    <div class="upload__list"></div>
+  </section>
+
+  <section class="cart center">
+    <div class="checkout">
+      <div class="checkout__header">
+        <span class="checkout__caption">Товар</span>
+        <span class="checkout__count">К-во</span>
+      </div>
+
+      <article class="checkout-item">
+        <img class="checkout-item__image" src="./img/menu.jpg" alt="Книга «10 причин любить тебя, любимый»">
+        <div class="checkout-item__content">
+          <h3 class="checkout-item__title">«10 причин любить тебя, любимый»</h3>
+          <p class="checkout-item__description">Десять причин, почему вы его любите, — с фотографиями из вашего архива
+            и тёплыми словами.</p>
+          <p class="checkout-item__price">4 500 руб.</p>
+          <div class="checkout-item__actions">
+            <a class="checkout-item__action" href="#">Избранное</a>
+            <a class="checkout-item__action" href="#">Удалить</a>
+          </div>
+        </div>
+        <div class="checkout-item__right">
+          <input class="checkout-item__input" type="number" value="1" min="1" aria-label="Количество товара">
+        </div>
+      </article>
+
+      <article class="checkout-item">
+        <img class="checkout-item__image" src="./img/nastan.jpg" alt="Книга «Моя семья — мой храм»">
+        <div class="checkout-item__content">
+          <h3 class="checkout-item__title">«Моя семья — мой храм»</h3>
+          <p class="checkout-item__description">Семейная книга о доме и близких: традиции, праздники и люди, которые
+            всегда рядом.</p>
+          <p class="checkout-item__price">5 200 руб.</p>
+          <div class="checkout-item__actions">
+            <a class="checkout-item__action" href="#">Избранное</a>
+            <a class="checkout-item__action" href="#">Удалить</a>
+          </div>
+        </div>
+        <div class="checkout-item__right">
+          <input class="checkout-item__input" type="number" value="1" min="1" aria-label="Количество товара">
+        </div>
+      </article>
+
+      <div class="checkout__buttons">
+        <button class="checkout__button" type="button">Очистить корзину</button>
+        <a class="checkout__button" href="catalog.html">Продолжить покупки</a>
+      </div>
+    </div>
+
+    <form class="cart-form" action="#">
+      <h2 class="cart-form__title">Оформление заказа</h2>
+
+      <div class="cart-form__inputs">
+        <input class="cart-form__input" type="text" placeholder="Имя, Фамилия">
+        <input class="cart-form__input" type="tel" placeholder="+7 904 000 80 80">
+        <input class="cart-form__input" type="text" placeholder="Адрес доставки">
+      </div>
+
+      <p class="cart-form__total">Итого: <span class="cart-form__total-sum">9 700 руб.</span></p>
+      <button class="cart-form__submit" type="submit">Оформить заказ</button>
+    </form>
+  </section>
+
+  <section class="specials specials_cart center">
+    <h2 class="specials__title">Специальные предложения</h2>
+
+    <div class="products">
+      <article class="product">
+        <img class="product__img" src="./img/tatran.jpg" alt="Книга «10 причин любить тебя, мама»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«10 причин любить тебя, мама»</h3>
+        <p class="product__desc">Десять причин и десять разворотов с фотографиями — книга любви и благодарности для мамы.</p>
+        <div class="product__prices">
+          <p class="product__price">4 500 руб.</p>
+          <p class="product__price product__price_old">5 900 руб.</p>
+        </div>
+      </article>
+
+      <article class="product">
+        <img class="product__img" src="./img/vilora.jpg" alt="Книга «10 причин любить тебя, папа»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«10 причин любить тебя, папа»</h3>
+        <p class="product__desc">Десять причин и десять разворотов с фотографиями — книга любви и благодарности для папы.</p>
+        <div class="product__prices">
+          <p class="product__price">4 500 руб.</p>
+          <p class="product__price product__price_old">5 900 руб.</p>
+        </div>
+      </article>
+
+      <article class="product">
+        <img class="product__img" src="./img/menu.jpg" alt="Книга «10 причин любить тебя, любимый»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«10 причин любить тебя, любимый»</h3>
+        <p class="product__desc">Десять причин, почему вы его любите, — с фотографиями из вашего архива и тёплыми словами.</p>
+        <div class="product__prices">
+          <p class="product__price">4 500 руб.</p>
+          <p class="product__price product__price_old">5 900 руб.</p>
+        </div>
+      </article>
+    </div>
+
+    <a class="catalog__link" href="catalog.html">Перейти в каталог</a>
+  </section>
+
+  <footer class="footer center">
+    <img class="footer__logo" src="./img/logo-black.svg" alt="Логотип">
+
+    <div class="footer__content">
+      <div class="footer__info">
+        <div class="footer__item">
+          <h4 class="footer__title">Меню</h4>
+          <nav class="footer__nav">
+            <ul class="footer__menu">
+              <li class="footer__menu-item"><a class="footer__link" href="index.html">Главная</a></li>
+              <li class="footer__menu-item"><a class="footer__link" href="catalog.html">Каталог</a></li>
+              <li class="footer__menu-item"><a class="footer__link" href="cart.html">Корзина</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer__item">
+          <h4 class="footer__title">Контакты</h4>
+          <a class="footer__link" href="tel:+79088008080">+7 908 800 80 80</a>
+          <a class="footer__link" href="mailto:help@momenty.ru">help@momenty.ru</a>
+
+          <div class="footer__socials">
+            <a class="footer__social-link" href="#"><img class="footer__social-icon" src="./img/vk.svg"
+                alt="ВКонтакте"></a>
+            <a class="footer__social-link" href="#"><img class="footer__social-icon" src="./img/telegram.svg"
+                alt="Telegram"></a>
+            <a class="footer__social-link" href="#"><img class="footer__social-icon" src="./img/dzen.svg"
+                alt="Дзен"></a>
+          </div>
+        </div>
+      </div>
+
+      <form class="subscribe">
+        <p class="subscribe__text">Получайте наши новости и обновления</p>
+        <input class="subscribe__input" type="email" placeholder="Ваш e-mail">
+        <button class="subscribe__button" type="submit">Подписаться</button>
+      </form>
+    </div>
+  </footer>
+
+  <script src="./photo.js"></script>
+
+</body>
+
+</html>

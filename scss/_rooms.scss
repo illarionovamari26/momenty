@@ -1,0 +1,73 @@
+.rooms {
+  padding-top: 64px;
+
+  &__title {
+    margin-bottom: 32px;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 59px;
+    color: $color-black;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 32px;
+  }
+
+  &__item {
+    grid-column: span 2;
+    // обложки квадратные — плитки тоже квадратные,
+    // поэтому картинка заполняет плитку целиком
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: $color-bg-grey;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 49px;
+    color: $color-white;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  &__item_big {
+    grid-column: span 3;
+  }
+
+  &__item_rest {
+    background-image: url("./img/rest.jpg"), url("./img/rest-bg.jpg");
+    background-size: contain, cover;
+  }
+
+  &__item_work {
+    background-image: url("./img/work.jpg"), url("./img/work-bg.jpg");
+    background-size: contain, cover;
+  }
+
+  &__item_kitchen {
+    background-image: url("./img/kitchen.jpg"), url("./img/kitchen-bg.jpg");
+    background-size: contain, cover;
+  }
+
+  &__item_kids {
+    background-image: url("./img/kids.jpg"), url("./img/kids-bg.jpg");
+    background-size: contain, cover;
+  }
+
+  &__item_bath {
+    background-image: url("./img/bath.jpg"), url("./img/bath-bg.jpg");
+    background-size: contain, cover;
+  }
+}
+.rooms__item {
+  transition: opacity 1s;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}

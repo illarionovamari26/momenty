@@ -1,0 +1,129 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 32px;
+  padding-bottom: 58px;
+  background-color: $color-bg-grey;
+
+  &__logo {
+    display: block;
+  }
+
+  &__content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 792px;
+  }
+
+  &__info {
+    display: flex;
+    gap: 129px;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__title {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 29px;
+    color: $color-black;
+  }
+
+  &__menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style-type: none;
+  }
+
+  &__link {
+    display: block;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 17px;
+    color: $color-grey;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+}
+
+.subscribe {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  &__text {
+    margin-bottom: 4px;
+    font-size: 14px;
+    line-height: 16px;
+    color: $color-black;
+  }
+
+  &__input {
+    display: block;
+    width: 275px;
+    height: 46px;
+    padding-left: 17px;
+    background: $color-white;
+    border: 1px solid $color-grey-light;
+    border-radius: $radius;
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 18px;
+    color: $color-grey-light;
+
+    &::placeholder {
+      color: $color-grey-light;
+    }
+  }
+
+  &__button {
+    background: rgba(222, 215, 215, 0.41);
+    border: 1px solid $color-white;
+    border-radius: $radius;
+    width: 275px;
+    height: 46px;
+    font-size: 15px;
+    line-height: 18px;
+    color: $color-black;
+    cursor: pointer;
+  }
+}
+// Ховеры подвала
+
+.footer__link {
+  transition: color 1s;
+}
+
+.footer__social-link {
+  transition: opacity 1s;
+
+  &:hover {
+    opacity: 0.6;
+  }
+}
+
+.subscribe__button {
+  transition: background-color 1s, color 1s, border-color 1s;
+
+  &:hover {
+    color: $color-white;
+    background-color: $color-black;
+    border-color: $color-black;
+  }
+}

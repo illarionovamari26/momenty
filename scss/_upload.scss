@@ -1,0 +1,92 @@
+.upload {
+  padding-top: 64px;
+
+  &__title {
+    margin-bottom: 16px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+    color: $color-black;
+  }
+
+  &__text {
+    max-width: 640px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    line-height: 17px;
+    color: $color-grey;
+  }
+
+  &__button {
+    display: inline-block;
+    padding: 10px 24px;
+    font-size: 14px;
+    line-height: 17px;
+    color: $color-black;
+    background-color: $color-white;
+    border: 1px solid $color-grey-light;
+    border-radius: $radius;
+    cursor: pointer;
+
+    &:hover {
+      border-color: $color-black;
+    }
+  }
+
+  &__count {
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 17px;
+    color: $color-grey;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  &__item {
+    position: relative;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  &__remove {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 24px;
+    height: 24px;
+    font-size: 14px;
+    line-height: 1;
+    color: $color-black;
+    background-color: $color-white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+
+    &:hover {
+      color: $color-grey;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .upload__list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .upload__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

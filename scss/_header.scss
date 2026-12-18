@@ -1,0 +1,136 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 76px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+
+ 
+  &__search {
+    width: 288px;
+    height: 41px;
+    padding-left: 32px;
+    background: transparent;
+    border: 1px solid $color-white;
+    border-radius: $radius;
+    font-size: 16px;
+    line-height: 20px;
+    color: $color-white;
+
+    &::placeholder {
+      color: $color-white;
+    }
+  }
+
+ 
+  &__menu {
+    display: flex;
+    gap: 32px;
+    list-style-type: none;
+  }
+
+  &__link {
+    font-size: 16px;
+    line-height: 20px;
+    color: $color-white;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__mobile {
+    display: none;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__icon {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    background-color: transparent;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border: none;
+    cursor: pointer;
+
+    &_menu {
+      background-image: url("./img/burger.svg");
+    }
+
+    &_search {
+      background-image: url("./img/search.svg");
+    }
+  }
+}
+.header__link {
+  transition: opacity 1s;
+
+  &:hover {
+    opacity: 0.7;
+  }
+}
+
+.header__icon {
+  transition: opacity 1s;
+
+  &:hover {
+    opacity: 0.7;
+  }
+} 
+  // Мобильное меню в шапке
+
+.header__logo-link {
+  display: block;
+}
+
+.header__menu-mob {
+  position: relative;
+
+  summary {
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+.header__menu-mob-list {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 160px;
+  padding: 20px;
+  background-color: $color-white;
+  border-radius: $radius;
+  box-shadow: 0px 4px 24px -8px rgba(0, 0, 0, 0.24);
+}
+
+.header__menu-mob-link {
+  font-size: 14px;
+  line-height: 17px;
+  color: $color-black;
+  text-decoration: none;
+  transition: color 1s;
+
+  &:hover {
+    color: $color-grey;
+  }
+}
+
+
+.header__icon_cart {
+  background-image: url("./img/cart.svg");
+  filter: brightness(0) invert(1);
+}

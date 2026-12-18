@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моменты — студия фотоальбомов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <section class="top top_main center">
+    <header class="header">
+      <a class="header__logo-link" href="index.html"><img class="header__logo" src="./img/logo.svg" alt="Логотип"></a>
+      <input class="header__search" type="text" placeholder="Поиск">
+      <nav class="header__nav">
+        <ul class="header__menu">
+          <li class="header__item"><a class="header__link" href="catalog.html">Каталог</a></li>
+          <li class="header__item"><a class="header__link" href="cart.html">Корзина</a></li>
+        </ul>
+      </nav>
+      <div class="header__mobile">
+      <button class="header__icon header__icon_search" type="button" aria-label="Поиск"></button><details class="header__menu-mob"><summary class="header__icon header__icon_menu" aria-label="Меню"></summary><nav class="header__menu-mob-list"><a class="header__menu-mob-link" href="index.html">Главная</a><a class="header__menu-mob-link" href="catalog.html">Каталог</a><a class="header__menu-mob-link" href="cart.html">Корзина</a></nav></details><a class="header__icon header__icon_cart" href="cart.html" aria-label="Корзина"></a>
+      </div>
+    </header>
+
+    <h1 class="top__title">Альбом, который расскажет о вас</h1>
+    <p class="top__text">Наши альбомы — ваши воспоминания</p>
+    <a class="top__link" href="catalog.html">Перейти в каталог</a>
+  </section>
+
+  <section class="rooms center">
+    <h2 class="rooms__title">Альбомы для ...</h2>
+
+    <div class="rooms__grid">
+      <a class="rooms__item rooms__item_big rooms__item_rest" href="catalog.html" aria-label="Альбомы для папы"></a>
+      <a class="rooms__item rooms__item_big rooms__item_work" href="catalog.html" aria-label="Альбомы для мамы"></a>
+      <a class="rooms__item rooms__item_kitchen" href="catalog.html" aria-label="Альбомы про любовь"></a>
+      <a class="rooms__item rooms__item_kids" href="catalog.html" aria-label="Семейные альбомы"></a>
+      <a class="rooms__item rooms__item_bath" href="catalog.html" aria-label="Свадебные альбомы"></a>
+    </div>
+  </section>
+
+  <section class="specials center">
+    <h2 class="specials__title">Специальные предложения</h2>
+
+    <div class="products">
+      <article class="product">
+        <img class="product__img" src="./img/voda.jpg" alt="Книга «Главное чудо этого года» для мамы">
+        <h3 class="product__title">«Главное чудо этого года» — маме</h3>
+        <p class="product__desc">Новогодний выпуск: десять разворотов о самом главном человеке года — с фотографиями и тёплыми словами.</p>
+        <div class="product__prices">
+          <p class="product__price">4 500 руб.</p>
+          <p class="product__price product__price_old">5 900 руб.</p>
+        </div>
+      </article>
+
+      <article class="product">
+        <img class="product__img" src="./img/ronald.jpg" alt="Книга «Главное чудо этого года» для папы">
+        <h3 class="product__title">«Главное чудо этого года» — папе</h3>
+        <p class="product__desc">Праздничная книга о папе: его забота, слова и моменты, которые хочется сохранить.</p>
+        <div class="product__prices">
+          <p class="product__price">4 500 руб.</p>
+          <p class="product__price product__price_old">5 900 руб.</p>
+        </div>
+      </article>
+
+      <article class="product">
+        <img class="product__img" src="./img/vent.jpg" alt="Книга «Главное чудо этого года» для любимой">
+        <h3 class="product__title">«Главное чудо этого года» — любимой</h3>
+        <p class="product__desc">Книга-подарок о любимом человеке: фотографии и признания на каждом развороте.</p>
+        <div class="product__prices">
+          <p class="product__price">4 500 руб.</p>
+          <p class="product__price product__price_old">5 900 руб.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="catalog center">
+    <h2 class="catalog__title">Каталог товаров</h2>
+
+    <div class="products">
+      <article class="product">
+        <img class="product__img" src="./img/tatran.jpg" alt="Книга «10 причин любить тебя, мама»">
+        <h3 class="product__title">«10 причин любить тебя, мама»</h3>
+        <p class="product__desc">Десять причин и десять разворотов с фотографиями — книга любви и благодарности для мамы.</p>
+        <p class="product__price">4 500 руб.</p>
+      </article>
+
+      <article class="product">
+        <img class="product__img" src="./img/vilora.jpg" alt="Книга «10 причин любить тебя, папа»">
+        <h3 class="product__title">«10 причин любить тебя, папа»</h3>
+        <p class="product__desc">Десять причин и десять разворотов с фотографиями — книга любви и благодарности для папы.</p>
+        <p class="product__price">4 500 руб.</p>
+      </article>
+
+      <article class="product">
+        <img class="product__img" src="./img/menu.jpg" alt="Книга «10 причин любить тебя, любимый»">
+        <h3 class="product__title">«10 причин любить тебя, любимый»</h3>
+        <p class="product__desc">Десять причин, почему вы его любите, — с фотографиями из вашего архива и тёплыми словами.</p>
+        <p class="product__price">4 500 руб.</p>
+      </article>
+
+      <article class="product">
+        <img class="product__img" src="./img/askesta.jpg" alt="Книга «Мой храм» для мамы">
+        <h3 class="product__title">«Мой храм» — маме</h3>
+        <p class="product__desc">Книга о маме как о доме: её тепло, привычки и слова, которые особенно дороги.</p>
+        <p class="product__price">4 800 руб.</p>
+      </article>
+
+      <article class="product">
+        <img class="product__img" src="./img/norman.jpg" alt="Книга «Любовь» для любимой">
+        <h3 class="product__title">«Любовь» — любимой</h3>
+        <p class="product__desc">Книга-признание: история вашей любви в фотографиях и словах.</p>
+        <p class="product__price">4 800 руб.</p>
+      </article>
+
+      <article class="product">
+        <img class="product__img" src="./img/nastan.jpg" alt="Книга «Моя семья — мой храм»">
+        <h3 class="product__title">«Моя семья — мой храм»</h3>
+        <p class="product__desc">Семейная книга о доме и близких: традиции, праздники и люди, которые всегда рядом.</p>
+        <p class="product__price">5 200 руб.</p>
+      </article>
+    </div>
+
+    <a class="catalog__link" href="catalog.html">Перейти в каталог</a>
+  </section>
+
+  <footer class="footer center">
+    <img class="footer__logo" src="./img/logo-black.svg" alt="Логотип">
+
+    <div class="footer__content">
+      <div class="footer__info">
+        <div class="footer__item">
+          <h4 class="footer__title">Меню</h4>
+          <nav class="footer__nav">
+            <ul class="footer__menu">
+              <li class="footer__menu-item"><a class="footer__link" href="index.html">Главная</a></li>
+              <li class="footer__menu-item"><a class="footer__link" href="catalog.html">Каталог</a></li>
+              <li class="footer__menu-item"><a class="footer__link" href="cart.html">Корзина</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer__item">
+          <h4 class="footer__title">Контакты</h4>
+          <a class="footer__link" href="tel:+79088008080">+7 908 800 80 80</a>
+          <a class="footer__link" href="mailto:help@momenty.ru">help@momenty.ru</a>
+
+          <div class="footer__socials">
+            <a class="footer__social-link" href="#"><img class="footer__social-icon" src="./img/vk.svg" alt="ВКонтакте"></a>
+            <a class="footer__social-link" href="#"><img class="footer__social-icon" src="./img/telegram.svg" alt="Telegram"></a>
+            <a class="footer__social-link" href="#"><img class="footer__social-icon" src="./img/dzen.svg" alt="Дзен"></a>
+          </div>
+        </div>
+      </div>
+
+      <form class="subscribe">
+        <p class="subscribe__text">Получайте наши новости и обновления</p>
+        <input class="subscribe__input" type="email" placeholder="Ваш e-mail">
+        <button class="subscribe__button" type="submit">Подписаться</button>
+      </form>
+    </div>
+  </footer>
+
+</body>
+</html>

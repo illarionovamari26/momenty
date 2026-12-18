@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Моменты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <section class="top top_catalog center">
+    <header class="header">
+      <a class="header__logo-link" href="index.html"><img class="header__logo" src="./img/logo.svg" alt="Логотип"></a>
+      <input class="header__search" type="text" placeholder="Поиск">
+      <nav class="header__nav">
+        <ul class="header__menu">
+          <li class="header__item"><a class="header__link" href="catalog.html">Каталог</a></li>
+          <li class="header__item"><a class="header__link" href="cart.html">Корзина</a></li>
+        </ul>
+      </nav>
+      <div class="header__mobile">
+        <button class="header__icon header__icon_search" type="button" aria-label="Поиск"></button><details class="header__menu-mob"><summary class="header__icon header__icon_menu" aria-label="Меню"></summary><nav class="header__menu-mob-list"><a class="header__menu-mob-link" href="index.html">Главная</a><a class="header__menu-mob-link" href="catalog.html">Каталог</a><a class="header__menu-mob-link" href="cart.html">Корзина</a></nav></details><a class="header__icon header__icon_cart" href="cart.html" aria-label="Корзина"></a>
+      </div>
+    </header>
+
+    <h1 class="top__title top__title_catalog">Каталог</h1>
+  </section>
+
+  <section class="catalog-page center">
+    <div class="catalog-page__controls">
+      <nav class="breadcrumbs">
+        <a class="breadcrumbs__link" href="index.html">Главная</a>
+        <span>/</span>
+        <span>Каталог товаров</span>
+      </nav>
+      <div class="filter-button-wrapper">
+        <button class="filter-button" type="button">Фильтрация</button>
+
+        <form class="filtering-form"  method="get">
+          <div class="filtering-form__content-wrapper">
+
+            <fieldset class="filtering-form__fieldset">
+              <legend class="filtering-form__legend">Сроки доставки</legend>
+
+              <div class="radio">
+                <input class="radio__input" type="radio" id="any" name="delivery-time" value="any" checked>
+                <label class="radio__label" for="any">Неважно</label>
+              </div>
+              <div class="radio">
+                <input class="radio__input" type="radio" id="today" name="delivery-time" value="today">
+                <label class="radio__label" for="today">Сегодня</label>
+              </div>
+              <div class="radio">
+                <input class="radio__input" type="radio" id="tomorrow" name="delivery-time" value="tomorrow">
+                <label class="radio__label" for="tomorrow">Завтра</label>
+              </div>
+              <div class="radio">
+                <input class="radio__input" type="radio" id="three-days" name="delivery-time" value="three-days">
+                <label class="radio__label" for="three-days">До 3 дней</label>
+              </div>
+              <div class="radio">
+                <input class="radio__input" type="radio" id="seven-days" name="delivery-time" value="seven-days">
+                <label class="radio__label" for="seven-days">До 7 дней</label>
+              </div>
+            </fieldset>
+
+            <fieldset class="filtering-form__fieldset">
+              <legend class="filtering-form__legend">Цена</legend>
+
+              <div class="range">
+                <label class="range__label" for="price-range">от 1 000 руб. до 10 000 руб.</label>
+                <div class="range__slider">
+                  <input class="range__input range__input--min" type="range" id="price-range" name="range-1" min="1000" max="10000" value="1000">
+                  <input class="range__input range__input--max" type="range" name="range-1" min="1000" max="10000" value="10000">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="filtering-form__fieldset">
+              <legend class="filtering-form__legend">Цвет</legend>
+
+              <div class="checkbox-list">
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-white" name="color" value="white">
+                  <label class="checkbox__label checkbox__label--white" for="color-white"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-black" name="color" value="black">
+                  <label class="checkbox__label checkbox__label--black" for="color-black"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-grey" name="color" value="grey">
+                  <label class="checkbox__label checkbox__label--gray" for="color-grey"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-red" name="color" value="red">
+                  <label class="checkbox__label checkbox__label--red" for="color-red"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-orange" name="color" value="orange">
+                  <label class="checkbox__label checkbox__label--orange" for="color-orange"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-yellow" name="color" value="yellow">
+                  <label class="checkbox__label checkbox__label--yellow" for="color-yellow"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-green" name="color" value="green">
+                  <label class="checkbox__label checkbox__label--green" for="color-green"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-turquoise" name="color" value="turquoise">
+                  <label class="checkbox__label checkbox__label--turquoise" for="color-turquoise"></label>
+                </div>
+
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-lightblue" name="color" value="lightblue">
+                  <label class="checkbox__label checkbox__label--lightblue" for="color-lightblue"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-blue" name="color" value="blue">
+                  <label class="checkbox__label checkbox__label--blue" for="color-blue"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-violet" name="color" value="violet">
+                  <label class="checkbox__label checkbox__label--violet" for="color-violet"></label>
+                </div>
+
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-purple" name="color" value="purple">
+                  <label class="checkbox__label checkbox__label--purple" for="color-purple"></label>
+                </div>
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-lilac" name="color" value="lilac">
+                  <label class="checkbox__label checkbox__label--lilac" for="color-lilac"></label>
+                </div>
+
+                <div class="checkbox">
+                  <input class="checkbox__input" type="checkbox" id="color-pink" name="color" value="pink">
+                  <label class="checkbox__label checkbox__label--pink" for="color-pink"></label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="filtering-form__fieldset filtering-form__fieldset--type">
+              <legend class="filtering-form__legend">Тип альбома</legend>
+
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="wedding" name="album-type" value="wedding" checked>
+                <label class="checkbox__label" for="wedding">Свадебный</label>
+              </div>
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="for-loved" name="album-type" value="for-loved" checked>
+                <label class="checkbox__label" for="for-loved">Для любимого</label>
+              </div>
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="for-parents" name="album-type" value="for-parents">
+                <label class="checkbox__label" for="for-parents">Для родителей</label>
+              </div>
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="kids" name="album-type" value="kids">
+                <label class="checkbox__label" for="kids">Детский</label>
+              </div>
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="graduation" name="album-type" value="graduation">
+                <label class="checkbox__label" for="graduation">Выпускной</label>
+              </div>
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="anniversary" name="album-type" value="anniversary">
+                <label class="checkbox__label" for="anniversary">Юбилей</label>
+              </div>
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="travel" name="album-type" value="travel">
+                <label class="checkbox__label" for="travel">Путешествия</label>
+              </div>
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="friends" name="album-type" value="friends">
+                <label class="checkbox__label" for="friends">Друзья</label>
+              </div>
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="grandparents" name="album-type" value="grandparents">
+                <label class="checkbox__label" for="grandparents">Для бабушки и дедушки</label>
+              </div>
+              <div class="checkbox">
+                <input class="checkbox__input" type="checkbox" id="other" name="album-type" value="other">
+                <label class="checkbox__label" for="other">Другое</label>
+              </div>
+            </fieldset>
+
+          </div>
+
+          <button class="filtering-form__button" type="submit">Применить</button>
+        </form>
+      </div>
+
+      <select class="catalog-page__select">
+        <option value="new">Порядок: сперва новые</option>
+        <option value="old">Сначала старые</option>
+        <option value="popular">По популярности</option>
+      </select>
+    </div>
+
+    <div class="catalog-page__list">
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/tatran-bed.jpg" alt="Книга «10 причин любить тебя, мама»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«10 причин любить тебя, мама»</h3>
+        <p class="product__desc">Десять причин и десять разворотов с фотографиями — книга любви и благодарности для мамы.</p>
+        <p class="product__price">4 500 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/vilora-chair.jpg" alt="Книга «10 причин любить тебя, папа»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«10 причин любить тебя, папа»</h3>
+        <p class="product__desc">Десять причин и десять разворотов с фотографиями — книга любви и благодарности для папы.</p>
+        <p class="product__price">4 500 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/menu-table.jpg" alt="Книга «10 причин любить тебя, любимый»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«10 причин любить тебя, любимый»</h3>
+        <p class="product__desc">Десять причин, почему вы его любите, — с фотографиями из вашего архива и тёплыми словами.</p>
+        <p class="product__price">4 500 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/askesta-sofa.jpg" alt="Книга «Мой храм» для мамы">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«Мой храм» — маме</h3>
+        <p class="product__desc">Книга о маме как о доме: её тепло, привычки и слова, которые особенно дороги.</p>
+        <p class="product__price">4 800 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/lunar.jpg" alt="Книга «Любовь» для любимой">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«Любовь» — любимой</h3>
+        <p class="product__desc">Книга-признание: история вашей любви в фотографиях и словах.</p>
+        <p class="product__price">4 800 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/nastan-shelf.jpg" alt="Книга «Моя семья — мой храм»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«Моя семья — мой храм»</h3>
+        <p class="product__desc">Семейная книга о доме и близких: традиции, праздники и люди, которые всегда рядом.</p>
+        <p class="product__price">5 200 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/tatran-bed.jpg" alt="Книга «10 причин любить тебя, мама»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«10 причин любить тебя, мама»</h3>
+        <p class="product__desc">Десять причин и десять разворотов с фотографиями — книга любви и благодарности для мамы.</p>
+        <p class="product__price">4 500 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/vilora-chair.jpg" alt="Книга «10 причин любить тебя, папа»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«10 причин любить тебя, папа»</h3>
+        <p class="product__desc">Десять причин и десять разворотов с фотографиями — книга любви и благодарности для папы.</p>
+        <p class="product__price">4 500 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/menu-table.jpg" alt="Книга «10 причин любить тебя, любимый»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«10 причин любить тебя, любимый»</h3>
+        <p class="product__desc">Десять причин, почему вы его любите, — с фотографиями из вашего архива и тёплыми словами.</p>
+        <p class="product__price">4 500 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/askesta-sofa.jpg" alt="Книга «Мой храм» для мамы">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«Мой храм» — маме</h3>
+        <p class="product__desc">Книга о маме как о доме: её тепло, привычки и слова, которые особенно дороги.</p>
+        <p class="product__price">4 800 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/lunar.jpg" alt="Книга «Любовь» для любимой">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«Любовь» — любимой</h3>
+        <p class="product__desc">Книга-признание: история вашей любви в фотографиях и словах.</p>
+        <p class="product__price">4 800 руб.</p>
+      </article>
+
+      <article class="product product_catalog">
+        <img class="product__img" src="./img/nastan-shelf.jpg" alt="Книга «Моя семья — мой храм»">
+        <div class="product__buttons">
+          <button class="product__button product__button_cart" type="button"></button>
+          <button class="product__button product__button_like" type="button"></button>
+        </div>
+        <h3 class="product__title">«Моя семья — мой храм»</h3>
+        <p class="product__desc">Семейная книга о доме и близких: традиции, праздники и люди, которые всегда рядом.</p>
+        <p class="product__price">5 200 руб.</p>
+      </article>
+    </div>
+
+    <a class="catalog-page__more" href="#">Показать еще</a>
+  </section>
+
+  <footer class="footer center">
+    <img class="footer__logo" src="./img/logo-black.svg" alt="Логотип">
+
+    <div class="footer__content">
+      <div class="footer__info">
+        <div class="footer__item">
+          <h4 class="footer__title">Меню</h4>
+          <nav class="footer__nav">
+            <ul class="footer__menu">
+              <li class="footer__menu-item"><a class="footer__link" href="index.html">Главная</a></li>
+              <li class="footer__menu-item"><a class="footer__link" href="catalog.html">Каталог</a></li>
+              <li class="footer__menu-item"><a class="footer__link" href="cart.html">Корзина</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer__item">
+          <h4 class="footer__title">Контакты</h4>
+          <a class="footer__link" href="tel:+79088008080">+7 908 800 80 80</a>
+          <a class="footer__link" href="mailto:help@momenty.ru">help@momenty.ru</a>
+          <div class="footer__socials">
+            <a class="footer__social-link" href="#"><img class="footer__social-icon" src="./img/vk.svg" alt="ВКонтакте"></a>
+            <a class="footer__social-link" href="#"><img class="footer__social-icon" src="./img/telegram.svg" alt="Telegram"></a>
+            <a class="footer__social-link" href="#"><img class="footer__social-icon" src="./img/dzen.svg" alt="Дзен"></a>
+          </div>
+        </div>
+      </div>
+
+      <form class="subscribe">
+        <p class="subscribe__text">Получайте наши новости и обновления</p>
+        <input class="subscribe__input" type="email" placeholder="Ваш e-mail">
+        <button class="subscribe__button" type="submit">Подписаться</button>
+      </form>
+    </div>
+  </footer>
+
+</body>
+</html>
